@@ -8,7 +8,7 @@
 3. Spring-data-jpa
 4. lombok
 
-<del>  #### 暂不支持：</del>
+#### 暂不支持：
 <del> crud </del>
 
 
