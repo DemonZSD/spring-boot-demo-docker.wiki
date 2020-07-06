@@ -8,8 +8,8 @@
 3. Spring-data-jpa
 4. lombok
 
-~~ #### 暂不支持：~~
-~~crud ~~
+<del>  #### 暂不支持：</del>
+<del> crud </del>
 
 
 #### 用到的技术栈(临时)
