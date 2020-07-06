@@ -5,9 +5,12 @@
 #### 目前支持特性：
 1. docker 构建
 2. 配置绑定bean
+3. Spring-data-jpa
+4. lombok
 
-#### 暂不支持：
-crud
+~~#### 暂不支持：~
+~~crud ~~
+
 
 #### 用到的技术栈(临时)
 1. Gson
