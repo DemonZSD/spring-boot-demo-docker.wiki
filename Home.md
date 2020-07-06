@@ -8,7 +8,7 @@
 3. Spring-data-jpa
 4. lombok
 
-~~#### 暂不支持：~
+~~ #### 暂不支持：~~
 ~~crud ~~
 
 
@@ -18,6 +18,7 @@
 3. 配置绑定bean
 4. docker构建
 
-
+#### 衍生的demo
+- Spring-boot-jpa-demo
 #### 后期规划
 未来将会以此衍生spring-boot-redis-demo，spring-boot-kafka-demo等
