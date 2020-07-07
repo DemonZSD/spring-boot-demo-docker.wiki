@@ -13,7 +13,7 @@
 
 
 #### 用到的技术栈(临时)
-1. Gson
+1. Gson as GsonHttpMessageConverter
 2. lombok
 3. 配置绑定bean
 4. docker构建
